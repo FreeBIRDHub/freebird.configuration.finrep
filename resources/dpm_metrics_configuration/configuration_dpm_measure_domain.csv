@@ -1,0 +1,437 @@
+domain_id,subdomain_id,variable_id,variable_code,variable_name
+EBA_Monetary,EBA_Monetary,EBA_MI1,mi1,10% CET1 threshold
+EBA_Monetary,EBA_Monetary,EBA_MI100,mi100,"CRM substitution effects Outflows, net of value adjustments and provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI1000,mi1000,Change in net interest income
+EBA_Monetary,EBA_Monetary,EBA_MI1001,mi1001,Change in the economic value of equity
+EBA_Monetary,EBA_Monetary,EBA_MI1005,mi1005,Changes in market value
+EBA_Monetary,EBA_Monetary,EBA_MI101,mi101,CRM Volatility adjustment to the exposure
+EBA_Monetary,EBA_Monetary,EBA_MI1010,mi1010,Economic value of equity
+EBA_Monetary,EBA_Monetary,EBA_MI102,mi102,CRM Volatility and maturity adjustments
+EBA_Monetary,EBA_Monetary,EBA_MI1022,mi1022,Net interest income
+EBA_Monetary,EBA_Monetary,EBA_MI1027,mi1027,Notional repricing cash flows
+EBA_Monetary,EBA_Monetary,EBA_MI1051,mi1051,Prior permission amount
+EBA_Monetary,EBA_Monetary,EBA_MI1052,mi1052,Stress scenario risk measure
+EBA_Monetary,EBA_Monetary,EBA_MI109,mi109,Effects of changes in accounting policies
+EBA_Monetary,EBA_Monetary,EBA_MI110,mi110,Effects of corrections of errors
+EBA_Monetary,EBA_Monetary,EBA_MI1111,mi1111,"Upward net curvature risk position, per risk factor"
+EBA_Monetary,EBA_Monetary,EBA_MI1112,mi1112,"Downward net curvature risk position, per risk factor"
+EBA_Monetary,EBA_Monetary,EBA_MI112,mi112,Eligible amount without transitional provisions
+EBA_Monetary,EBA_Monetary,EBA_MI115,mi115,Expected loss amount
+EBA_Monetary,EBA_Monetary,EBA_MI116,mi116,"Exposure after CRM substitution effects pre conversion factors, including value adjustments and provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI117,mi117,"Exposure after CRM substitution effects pre conversion factors, net of value adjustments and provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI118,mi118,Exposure net of value adjustments and provisions
+EBA_Monetary,EBA_Monetary,EBA_MI119,mi119,Exposure value
+EBA_Monetary,EBA_Monetary,EBA_MI120,mi120,Exposure value - all exposures
+EBA_Monetary,EBA_Monetary,EBA_MI1200,mi1200,Net change of own funds requirements resulting from the reclassification
+EBA_Monetary,EBA_Monetary,EBA_MI1201,mi1201,Squared rescaled scenario risk measure
+EBA_Monetary,EBA_Monetary,EBA_MI1204,mi1204,Partial expected shortfall measure
+EBA_Monetary,EBA_Monetary,EBA_MI1205,mi1205,Partial expected shortfall measure at time t
+EBA_Monetary,EBA_Monetary,EBA_MI1206,mi1206,Unconstrained expected shortfall measure
+EBA_Monetary,EBA_Monetary,EBA_MI1207,mi1207,Expected shortfall
+EBA_Monetary,EBA_Monetary,EBA_MI1208,mi1208,Gains or losses in case of default of the issuer (JTD DRC)
+EBA_Monetary,EBA_Monetary,EBA_MI121,mi121,Exposure Value deducted from own funds
+EBA_Monetary,EBA_Monetary,EBA_MI1210,mi1210,Rescaled scenario risk measure
+EBA_Monetary,EBA_Monetary,EBA_MI1211,mi1211,"Gains or losses in case of default of the issuer (JTD DRC), net per issuer"
+EBA_Monetary,EBA_Monetary,EBA_MI122,mi122,"Exposure value, including value adjustments and provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI123,mi123,"Exposure value, including value adjustments and provisions, deducted from own funds"
+EBA_Monetary,EBA_Monetary,EBA_MI124,mi124,"Exposure value, including value adjustments and provisions, subject to risk weights"
+EBA_Monetary,EBA_Monetary,EBA_MI125,mi125,"Exposure value, net of value adjustments and provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI126,mi126,"Exposure value, net of value adjustments and provisions, deducted from own funds"
+EBA_Monetary,EBA_Monetary,EBA_MI127,mi127,"Exposure value, net of value adjustments and provisions, subject to risk weights"
+EBA_Monetary,EBA_Monetary,EBA_MI129,mi129,Fair value
+EBA_Monetary,EBA_Monetary,EBA_MI1301,mi1301,Expected shortfall risk measure
+EBA_Monetary,EBA_Monetary,EBA_MI1303,mi1303,Sum of curvature risk positions
+EBA_Monetary,EBA_Monetary,EBA_MI1310,mi1310,Annual expense or estimated cost
+EBA_Monetary,EBA_Monetary,EBA_MI132,mi132,"Fully adjusted exposure value (E*), net of value adjustments and provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI133,mi133,Fully adjusted exposure value E* including value adjustments and provisions
+EBA_Monetary,EBA_Monetary,EBA_MI134,mi134,Goodwill included in carrying amount
+EBA_Monetary,EBA_Monetary,EBA_MI1344,mi1344,Sum of weighted sensitivities
+EBA_Monetary,EBA_Monetary,EBA_MI135,mi135,Accumulated change in fair value before taxes
+EBA_Monetary,EBA_Monetary,EBA_MI136,mi136,Gross carrying amount
+EBA_Monetary,EBA_Monetary,EBA_MI1360,mi1360,Intra-group transaction significance threshold_1
+EBA_Monetary,EBA_Monetary,EBA_MI1361,mi1361,Intra-group transaction significance threshold_2
+EBA_Monetary,EBA_Monetary,EBA_MI1362,mi1362,Intra-group transaction significance threshold_3
+EBA_Monetary,EBA_Monetary,EBA_MI1363,mi1363,Risk concentration quantitative limit
+EBA_Monetary,EBA_Monetary,EBA_MI1364,mi1364,Aggregated amount of amount of intra-group transaction at reporting date and of carrying amount of intra-group transaction
+EBA_Monetary,EBA_Monetary,EBA_MI1365,mi1365,Amount of intra-group transaction at reporting date
+EBA_Monetary,EBA_Monetary,EBA_MI1366,mi1366,Carrying amount of intra-group transaction
+EBA_Monetary,EBA_Monetary,EBA_MI1367,mi1367,Value of intra-group transaction at reporting date
+EBA_Monetary,EBA_Monetary,EBA_MI1368,mi1368,Net receivables related to insurance/reinsurance intra-group transaction
+EBA_Monetary,EBA_Monetary,EBA_MI1369,mi1369,Amount of P&L intra-group transaction
+EBA_Monetary,EBA_Monetary,EBA_MI1370,mi1370,Amount of intra-group transaction at transaction date
+EBA_Monetary,EBA_Monetary,EBA_MI1371,mi1371,Value of collateral for collateralised debt or asset value for intra-group transaction involving asset transfer
+EBA_Monetary,EBA_Monetary,EBA_MI1372,mi1372,Amount of dividends/interest/coupon and other payments
+EBA_Monetary,EBA_Monetary,EBA_MI1373,mi1373,Notional amount of the intra-group transaction
+EBA_Monetary,EBA_Monetary,EBA_MI1374,mi1374,Value of collateral for derivatives intra-group transactions
+EBA_Monetary,EBA_Monetary,EBA_MI1376,mi1376,Amount of the exposures after credit or insurance risk mitigation technique and exemptions
+EBA_Monetary,EBA_Monetary,EBA_MI1377,mi1377,Deduction due to exemptions
+EBA_Monetary,EBA_Monetary,EBA_MI1378,mi1378,Deduction due to credit or insurance risk mitigation technique
+EBA_Monetary,EBA_Monetary,EBA_MI1379,mi1379,Total exposure towards a single counterparty
+EBA_Monetary,EBA_Monetary,EBA_MI1380,mi1380,Total amount of exposures
+EBA_Monetary,EBA_Monetary,EBA_MI1381,mi1381,Revenues stemming from derivatives
+EBA_Monetary,EBA_Monetary,EBA_MI1382,mi1382,Claims (for insurance)
+EBA_Monetary,EBA_Monetary,EBA_MI1383,mi1383,Value of intra-group transaction at starting date
+EBA_Monetary,EBA_Monetary,EBA_MI1384,mi1384,Premium (for insurance)
+EBA_Monetary,EBA_Monetary,EBA_MI1385,mi1385,Maximum possible value of contingent liabilities
+EBA_Monetary,EBA_Monetary,EBA_MI1386,mi1386,Reinsurance result (for reinsurance)
+EBA_Monetary,EBA_Monetary,EBA_MI1387,mi1387,Value of guaranteed assets
+EBA_Monetary,EBA_Monetary,EBA_MI1388,mi1388,Revenues stemming from the off balance sheet items
+EBA_Monetary,EBA_Monetary,EBA_MI1389,mi1389,Reinsurance recoverables
+EBA_Monetary,EBA_Monetary,EBA_MI1390,mi1390,Maximum cover by insurance/reinsurance intra-group transaction
+EBA_Monetary,EBA_Monetary,EBA_MI141,mi141,Incremental default and migration risk capital charge
+EBA_Monetary,EBA_Monetary,EBA_MI142,mi142,Incremental default and migration risk capital charge last measure
+EBA_Monetary,EBA_Monetary,EBA_MI143,mi143,Incurred CVA
+EBA_Monetary,EBA_Monetary,EBA_MI15,mi15,Adjusted stressed VaR
+EBA_Monetary,EBA_Monetary,EBA_MI153,mi153,Exposure value after application of exemptions and CRM
+EBA_Monetary,EBA_Monetary,EBA_MI154,mi154,Exposure value before application of exemptions and CRM
+EBA_Monetary,EBA_Monetary,EBA_MI155,mi155,LE Original exposure
+EBA_Monetary,EBA_Monetary,EBA_MI156,mi156,LE Percentage against capital before application of exemptions and CRM
+EBA_Monetary,EBA_Monetary,EBA_MI1561,mi1561,Amount as defined in Annex IV of ITS on ICT TPP register
+EBA_Monetary,EBA_Monetary,EBA_MI159,mi159,Amount of accumulated impairment
+EBA_Monetary,EBA_Monetary,EBA_MI16,mi16,Adjusted VaR
+EBA_Monetary,EBA_Monetary,EBA_MI160,mi160,Limit for grandfathering of instruments not constituting State aid
+EBA_Monetary,EBA_Monetary,EBA_MI161,mi161,Losses stemming from lending collateralised
+EBA_Monetary,EBA_Monetary,EBA_MI162,mi162,Losses stemming from lending collateralised - Valued with mortgage lending value
+EBA_Monetary,EBA_Monetary,EBA_MI164,mi164,Maximum amount of the collateral/guarantee that can be considered
+EBA_Monetary,EBA_Monetary,EBA_MI166,mi166,Mean credit spread
+EBA_Monetary,EBA_Monetary,EBA_MI17,mi17,Adjustment to the risk-weighted exposure amount due to maturity mismatches
+EBA_Monetary,EBA_Monetary,EBA_MI170,mi170,Notional amount
+EBA_Monetary,EBA_Monetary,EBA_MI171,mi171,Notional amount retained or repurchased of credit protection
+EBA_Monetary,EBA_Monetary,EBA_MI172,mi172,"Nominal amount, Maximum collateral/guarantee that can be considered"
+EBA_Monetary,EBA_Monetary,EBA_MI18,mi18,"Adjustment to Value used for market risk, net, weighted after cap due to infringement of the due diligence provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI180,mi180,Original exposure pre conversion factors
+EBA_Monetary,EBA_Monetary,EBA_MI182,mi182,Overall effect (adjustment) due to infringement of the due diligence provisions
+EBA_Monetary,EBA_Monetary,EBA_MI183,mi183,"Own funds requirement before alleviation due to expected loss, diversification and risk mitigation techniques"
+EBA_Monetary,EBA_Monetary,EBA_MI184,mi184,Own funds requirements
+EBA_Monetary,EBA_Monetary,EBA_MI19,mi19,After transitional provisions
+EBA_Monetary,EBA_Monetary,EBA_MI191,mi191,Present value
+EBA_Monetary,EBA_Monetary,EBA_MI192,mi192,Latest available stressed VaR
+EBA_Monetary,EBA_Monetary,EBA_MI193,mi193,Previous day VaR
+EBA_Monetary,EBA_Monetary,EBA_MI194,mi194,Price difference exposure due to unsettled transactions
+EBA_Monetary,EBA_Monetary,EBA_MI195,mi195,Principal amount outstanding
+EBA_Monetary,EBA_Monetary,EBA_MI198,mi198,Qualifying amount
+EBA_Monetary,EBA_Monetary,EBA_MI2,mi2,17.65% CET1 threshold
+EBA_Monetary,EBA_Monetary,EBA_MI204,mi204,Reduction in RWA due to value adjustments and provisions
+EBA_Monetary,EBA_Monetary,EBA_MI208,mi208,Economic loss
+EBA_Monetary,EBA_Monetary,EBA_MI211,mi211,Risk adjustments and provisions
+EBA_Monetary,EBA_Monetary,EBA_MI212,mi212,Risk weighted exposure amount
+EBA_Monetary,EBA_Monetary,EBA_MI213,mi213,Risk weighted exposure amount after CAP
+EBA_Monetary,EBA_Monetary,EBA_MI214,mi214,Risk weighted exposure amount before CAP
+EBA_Monetary,EBA_Monetary,EBA_MI22,mi22,All price risk capital charge for CTP
+EBA_Monetary,EBA_Monetary,EBA_MI225,mi225,Stressed VAR
+EBA_Monetary,EBA_Monetary,EBA_MI228,mi228,Threshold applied in data collection - highest
+EBA_Monetary,EBA_Monetary,EBA_MI229,mi229,Threshold applied in data collection - lowest
+EBA_Monetary,EBA_Monetary,EBA_MI23,mi23,All price risk capital charge for CTP Floor
+EBA_Monetary,EBA_Monetary,EBA_MI230,mi230,Total amount of securitisation exposures originated
+EBA_Monetary,EBA_Monetary,EBA_MI231,mi231,Total amount of underlying securitised exposures of every originator
+EBA_Monetary,EBA_Monetary,EBA_MI232,mi232,Total amount of underlying securitised exposures of every originator at origination date
+EBA_Monetary,EBA_Monetary,EBA_MI235,mi235,Total risk exposure amount
+EBA_Monetary,EBA_Monetary,EBA_MI236,mi236,Total risk exposure amount contribution to the group
+EBA_Monetary,EBA_Monetary,EBA_MI237,mi237,"Total risk exposure amount, Risk weighted exposure amount"
+EBA_Monetary,EBA_Monetary,EBA_MI24,mi24,All price risk charge for CTP 12 weeks average
+EBA_Monetary,EBA_Monetary,EBA_MI243,mi243,Transitional computable amount
+EBA_Monetary,EBA_Monetary,EBA_MI244,mi244,Transitional provisions
+EBA_Monetary,EBA_Monetary,EBA_MI25,mi25,All price risk charge for CTP last measure
+EBA_Monetary,EBA_Monetary,EBA_MI250,mi250,Unsettled transactions at settlement price
+EBA_Monetary,EBA_Monetary,EBA_MI253,mi253,Value adjustments and provision associated with the original exposure
+EBA_Monetary,EBA_Monetary,EBA_MI255,mi255,"Value used for market risk, gross"
+EBA_Monetary,EBA_Monetary,EBA_MI256,mi256,"Value used for market risk, net"
+EBA_Monetary,EBA_Monetary,EBA_MI257,mi257,"Value used for market risk, net, weighted after cap"
+EBA_Monetary,EBA_Monetary,EBA_MI258,mi258,"Value used for market risk, net, weighted before cap"
+EBA_Monetary,EBA_Monetary,EBA_MI259,mi259,"Value used for market risk, subject to capital charge"
+EBA_Monetary,EBA_Monetary,EBA_MI260,mi260,"Value used for market risk, to be deducted from own funds"
+EBA_Monetary,EBA_Monetary,EBA_MI261,mi261,VAR
+EBA_Monetary,EBA_Monetary,EBA_MI263,mi263,Alternative LR Exposure Value. Method 2
+EBA_Monetary,EBA_Monetary,EBA_MI264,mi264,Alternative LR Exposure Value. Method 3
+EBA_Monetary,EBA_Monetary,EBA_MI265,mi265,Leverage ratio exposure value
+EBA_Monetary,EBA_Monetary,EBA_MI266,mi266,LR Exposure Value. Current replacement cost. Mark-to-Market Method
+EBA_Monetary,EBA_Monetary,EBA_MI267,mi267,Notional amount (same reference name and bought protection from CCP)
+EBA_Monetary,EBA_Monetary,EBA_MI268,mi268,Notional amount (same reference name and counterparty or CCP)
+EBA_Monetary,EBA_Monetary,EBA_MI269,mi269,Notional amount (same reference name)
+EBA_Monetary,EBA_Monetary,EBA_MI27,mi27,Alleviation of own funds requirements due to diversification
+EBA_Monetary,EBA_Monetary,EBA_MI272,mi272,Carrying amount assuming no netting or other credit risk mitigation
+EBA_Monetary,EBA_Monetary,EBA_MI273,mi273,Alternative LR Exposure Value. Add-on. Mark-to-Market Method. Assuming no netting or CRM
+EBA_Monetary,EBA_Monetary,EBA_MI274,mi274,Alternative LR Exposure Value. Add-on. Mark-to-Market Method. Method 2
+EBA_Monetary,EBA_Monetary,EBA_MI275,mi275,LR Exposure Value. Add-on. Mark-to-Market Method
+EBA_Monetary,EBA_Monetary,EBA_MI277,mi277,Amount due 30 days
+EBA_Monetary,EBA_Monetary,EBA_MI278,mi278,Amount due 30 days net of liquid collateral
+EBA_Monetary,EBA_Monetary,EBA_MI279,mi279,Amount of additional collateral
+EBA_Monetary,EBA_Monetary,EBA_MI28,mi28,Alleviation of own funds requirements due to risk mitigation techniques
+EBA_Monetary,EBA_Monetary,EBA_MI280,mi280,Payments due 30 days not reflected in the market value
+EBA_Monetary,EBA_Monetary,EBA_MI284,mi284,Threshold for holdings in relevant entities where an institution does not have a significant investment
+EBA_Monetary,EBA_Monetary,EBA_MI285,mi285,CRM unfunded credit protection adjusted values (G*) - Outflows
+EBA_Monetary,EBA_Monetary,EBA_MI286,mi286,Cumulative gains and losses due to changes in own credit risk on fair valued liabilities [prudential filter]
+EBA_Monetary,EBA_Monetary,EBA_MI287,mi287,Nominal amount
+EBA_Monetary,EBA_Monetary,EBA_MI29,mi29,Alleviation of own funds requirements due to the expected loss captured in business practices
+EBA_Monetary,EBA_Monetary,EBA_MI290,mi290,Amount specified for AE purposes
+EBA_Monetary,EBA_Monetary,EBA_MI291,mi291,Asset-specific value
+EBA_Monetary,EBA_Monetary,EBA_MI292,mi292,Asset-specific value. Excess of min coverage required
+EBA_Monetary,EBA_Monetary,EBA_MI295,mi295,Nominal amount. Excess of min coverage required
+EBA_Monetary,EBA_Monetary,EBA_MI296,mi296,Present value (swap)
+EBA_Monetary,EBA_Monetary,EBA_MI297,mi297,Present value (swap). Excess of min coverage required
+EBA_Monetary,EBA_Monetary,EBA_MI298,mi298,"Accumulated impairment, accumulated changes in fair value due to credit risk"
+EBA_Monetary,EBA_Monetary,EBA_MI30,mi30,Amount assigned to direct credit substitutes
+EBA_Monetary,EBA_Monetary,EBA_MI302,mi302,Notional amount (same reference name and same or higher maturity)
+EBA_Monetary,EBA_Monetary,EBA_MI303,mi303,LR Exposure Value. Collateralised
+EBA_Monetary,EBA_Monetary,EBA_MI304,mi304,LR Exposure Value. Non collateralised
+EBA_Monetary,EBA_Monetary,EBA_MI305,mi305,Exposure net of value adjustments and provisions. Collateralised
+EBA_Monetary,EBA_Monetary,EBA_MI306,mi306,Exposure net of value adjustments and provisions. Non collateralised
+EBA_Monetary,EBA_Monetary,EBA_MI307,mi307,Mark-to-market (Mark-to-Model) value
+EBA_Monetary,EBA_Monetary,EBA_MI308,mi308,Outstanding amount
+EBA_Monetary,EBA_Monetary,EBA_MI309,mi309,Risk weighted exposure amount pre SME-supporting factor
+EBA_Monetary,EBA_Monetary,EBA_MI31,mi31,Amount assigned to eligible liquidity facilities
+EBA_Monetary,EBA_Monetary,EBA_MI310,mi310,Risk weighted exposure amount after SME-supporting factor
+EBA_Monetary,EBA_Monetary,EBA_MI311,mi311,After transitional provisions (mean of monthly values over a quarter)
+EBA_Monetary,EBA_Monetary,EBA_MI312,mi312,LR Exposure Value (mean of monthly values over a quarter)
+EBA_Monetary,EBA_Monetary,EBA_MI315,mi315,Alternative LR Exposure value. Add-on for SFT
+EBA_Monetary,EBA_Monetary,EBA_MI32,mi32,Amount assigned to IRS / CRS
+EBA_Monetary,EBA_Monetary,EBA_MI320,mi320,LE Exposure value after application of exemptions and CRM
+EBA_Monetary,EBA_Monetary,EBA_MI322,mi322,Fair value according to regulatory netting
+EBA_Monetary,EBA_Monetary,EBA_MI323,mi323,Value after prudential haircuts
+EBA_Monetary,EBA_Monetary,EBA_MI324,mi324,Amount after applicable outflow rate
+EBA_Monetary,EBA_Monetary,EBA_MI325,mi325,Amount after applicable inflow rate
+EBA_Monetary,EBA_Monetary,EBA_MI33,mi33,Amount assigned to other off-balance sheet items
+EBA_Monetary,EBA_Monetary,EBA_MI336,mi336,Surplus/(Deficit) of stable funding
+EBA_Monetary,EBA_Monetary,EBA_MI337,mi337,Surplus/(Deficit) of liquid assets
+EBA_Monetary,EBA_Monetary,EBA_MI339,mi339,Maximum amount of the collateral that can be considered
+EBA_Monetary,EBA_Monetary,EBA_MI34,mi34,Amount contractually required to pay at maturity
+EBA_Monetary,EBA_Monetary,EBA_MI340,mi340,Maximum amount of the guarantee that can be considered
+EBA_Monetary,EBA_Monetary,EBA_MI341,mi341,Amount of new funds
+EBA_Monetary,EBA_Monetary,EBA_MI342,mi342,Amount of roll-over of liabilities
+EBA_Monetary,EBA_Monetary,EBA_MI343,mi343,Amount of liabilities maturing
+EBA_Monetary,EBA_Monetary,EBA_MI348,mi348,"Carrying amount, fair value"
+EBA_Monetary,EBA_Monetary,EBA_MI349,mi349,"Carrying amount, fair value, nominal value"
+EBA_Monetary,EBA_Monetary,EBA_MI35,mi35,Amount of Assets involved in the services provided by the institution
+EBA_Monetary,EBA_Monetary,EBA_MI352,mi352,"Fair value, Nominal amount"
+EBA_Monetary,EBA_Monetary,EBA_MI353,mi353,Gross amount before applicable inflow rate
+EBA_Monetary,EBA_Monetary,EBA_MI354,mi354,Gross amount before applicable outflow rate
+EBA_Monetary,EBA_Monetary,EBA_MI355,mi355,Net amount before applicable outflow/inflow rate
+EBA_Monetary,EBA_Monetary,EBA_MI356,mi356,Net amount of roll-overs plus new funds minus liabilities maturing
+EBA_Monetary,EBA_Monetary,EBA_MI357,mi357,Nominal value
+EBA_Monetary,EBA_Monetary,EBA_MI360,mi360,Value for CB-eligible collateral use
+EBA_Monetary,EBA_Monetary,EBA_MI37,mi37,Amount of cumulative change in fair values attributable to changes in credit risk
+EBA_Monetary,EBA_Monetary,EBA_MI40,mi40,Amount that exceeds the limit for grandfathering of instruments not constituting State aid
+EBA_Monetary,EBA_Monetary,EBA_MI41,mi41,Amount that exceeds the limits for grandfathering
+EBA_Monetary,EBA_Monetary,EBA_MI419,mi419,Capped notional amount
+EBA_Monetary,EBA_Monetary,EBA_MI42,mi42,Amount used for LGD adjustment
+EBA_Monetary,EBA_Monetary,EBA_MI420,mi420,Market value
+EBA_Monetary,EBA_Monetary,EBA_MI422,mi422,Leverage ratio exposure amount hypothetically exempted
+EBA_Monetary,EBA_Monetary,EBA_MI423,mi423,Amounts deducted with fully phased-in definition
+EBA_Monetary,EBA_Monetary,EBA_MI424,mi424,Amounts deducted including transitional provisions
+EBA_Monetary,EBA_Monetary,EBA_MI425,mi425,Add-on amount for difference between transaction legs
+EBA_Monetary,EBA_Monetary,EBA_MI426,mi426,Add-on amount for floor adjustment
+EBA_Monetary,EBA_Monetary,EBA_MI427,mi427,Value of exempted leg of client-cleared trade exposures
+EBA_Monetary,EBA_Monetary,EBA_MI428,mi428,Current replacement cost
+EBA_Monetary,EBA_Monetary,EBA_MI429,mi429,Amount of eligible cash variation margin offset against derivatives market values
+EBA_Monetary,EBA_Monetary,EBA_MI43,mi43,Amounts derecognised for capital purposes
+EBA_Monetary,EBA_Monetary,EBA_MI430,mi430,Potential future exposure value
+EBA_Monetary,EBA_Monetary,EBA_MI431,mi431,Original exposure value
+EBA_Monetary,EBA_Monetary,EBA_MI432,mi432,Amount of eligible purchased credit derivatives offset against written credit derivatives
+EBA_Monetary,EBA_Monetary,EBA_MI433,mi433,Liquidity coverage market value
+EBA_Monetary,EBA_Monetary,EBA_MI435,mi435,Liquidity coverage weighted amount
+EBA_Monetary,EBA_Monetary,EBA_MI436,mi436,Liquidity coverage cash value
+EBA_Monetary,EBA_Monetary,EBA_MI437,mi437,Liquidity coverage market value of collateral given
+EBA_Monetary,EBA_Monetary,EBA_MI438,mi438,Liquidity coverage weighted amount of collateral given
+EBA_Monetary,EBA_Monetary,EBA_MI439,mi439,Liquidity coverage market value of collateral received
+EBA_Monetary,EBA_Monetary,EBA_MI44,mi44,Amounts exempted from the LE regime
+EBA_Monetary,EBA_Monetary,EBA_MI440,mi440,Liquidity coverage weighted amount of collateral received
+EBA_Monetary,EBA_Monetary,EBA_MI441,mi441,Amount of reduction for inflows
+EBA_Monetary,EBA_Monetary,EBA_MI442,mi442,Excess liquid assets amount
+EBA_Monetary,EBA_Monetary,EBA_MI443,mi443,Liquidity coverage weighted amount adjusted before cap
+EBA_Monetary,EBA_Monetary,EBA_MI444,mi444,Outflows for adjustment of Liquidity coverage weighted amount
+EBA_Monetary,EBA_Monetary,EBA_MI445,mi445,Inflows for adjustment of Liquidity coverage weighted amount
+EBA_Monetary,EBA_Monetary,EBA_MI446,mi446,Liquidity coverage weighted amount adjusted after cap
+EBA_Monetary,EBA_Monetary,EBA_MI447,mi447,Amount of Pillar 2 requirement
+EBA_Monetary,EBA_Monetary,EBA_MI448,mi448,Alternative leverage ratio exposure value. Add-on amount
+EBA_Monetary,EBA_Monetary,EBA_MI449,mi449,Alternative leverage ratio exposure value. Add-on amount assuming no netting or other credit risk mitigation
+EBA_Monetary,EBA_Monetary,EBA_MI45,mi45,"Amounts not recognised as an asset, due to limits of paragraph 58 (b)"
+EBA_Monetary,EBA_Monetary,EBA_MI450,mi450,Deficit of total capital as regards the minimum own funds requirements of the Basel I floor
+EBA_Monetary,EBA_Monetary,EBA_MI457,mi457,"Accumulated impairment, accumulated changes in fair value due to credit risk, provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI459,mi459,Factor amount
+EBA_Monetary,EBA_Monetary,EBA_MI462,mi462,Exposure Value (IFRS 9)
+EBA_Monetary,EBA_Monetary,EBA_MI466,mi466,Expected credit loss amount (IFRS 9)
+EBA_Monetary,EBA_Monetary,EBA_MI47,mi47,Applicable limit for institutions
+EBA_Monetary,EBA_Monetary,EBA_MI478,mi478,Exposure value including total provisions and adjustments or deductions (uncapped)
+EBA_Monetary,EBA_Monetary,EBA_MI479,mi479,"Market value, fair value"
+EBA_Monetary,EBA_Monetary,EBA_MI482,mi482,Sensitivity to delta risk factors
+EBA_Monetary,EBA_Monetary,EBA_MI483,mi483,Gross jump-to-default (JTD) amount
+EBA_Monetary,EBA_Monetary,EBA_MI484,mi484,Gross notional value
+EBA_Monetary,EBA_Monetary,EBA_MI485,mi485,Adjustment to risk weighted exposure amount due to SME supporting factor
+EBA_Monetary,EBA_Monetary,EBA_MI486,mi486,Adjustment to risk weighted exposure amount due to Infrastructure projects supporting factor
+EBA_Monetary,EBA_Monetary,EBA_MI487,mi487,"Exposure value, net of value adjustments and provisions and excluding exposures cleared through a CCP"
+EBA_Monetary,EBA_Monetary,EBA_MI488,mi488,Pre-credit derivatives risk weighted exposure amount
+EBA_Monetary,EBA_Monetary,EBA_MI49,mi49,Applicable limit for non institutions
+EBA_Monetary,EBA_Monetary,EBA_MI496,mi496,Replacement cost without the effect of NICA and cash variation margin
+EBA_Monetary,EBA_Monetary,EBA_MI497,mi497,Effect recognised of collateral on NICA for QCCP client-cleared transactions
+EBA_Monetary,EBA_Monetary,EBA_MI498,mi498,Potential future exposure value (multiplier at 1)
+EBA_Monetary,EBA_Monetary,EBA_MI499,mi499,Effect lower multiplier for QCCP client-cleared transaction on the PFE
+EBA_Monetary,EBA_Monetary,EBA_MI500,mi500,Positive fair value
+EBA_Monetary,EBA_Monetary,EBA_MI501,mi501,Negative fair value
+EBA_Monetary,EBA_Monetary,EBA_MI502,mi502,Adjustments to carrying amount
+EBA_Monetary,EBA_Monetary,EBA_MI503,mi503,"Accumulated impairment, accumulated negative changes in fair value due to credit risk"
+EBA_Monetary,EBA_Monetary,EBA_MI504,mi504,Accumulated negative changes in fair value due to credit risk
+EBA_Monetary,EBA_Monetary,EBA_MI505,mi505,Accumulated negative value adjustments. Market risk induced
+EBA_Monetary,EBA_Monetary,EBA_MI506,mi506,Accumulated negative value adjustments. Credit risk induced
+EBA_Monetary,EBA_Monetary,EBA_MI507,mi507,Accumulated write-offs. Partial
+EBA_Monetary,EBA_Monetary,EBA_MI508,mi508,Accumulated write-offs. Total
+EBA_Monetary,EBA_Monetary,EBA_MI51,mi51,ASA modified nominal amount
+EBA_Monetary,EBA_Monetary,EBA_MI517,mi517,Carrying amount of non-derivative financial assets (net of direct short positions)
+EBA_Monetary,EBA_Monetary,EBA_MI52,mi52,Assumed charge for CTP floor - weighted positions after cap
+EBA_Monetary,EBA_Monetary,EBA_MI523,mi523,Gross loss amount net of direct recoveries (flow)
+EBA_Monetary,EBA_Monetary,EBA_MI526,mi526,Cash value
+EBA_Monetary,EBA_Monetary,EBA_MI527,mi527,Cash value (net)
+EBA_Monetary,EBA_Monetary,EBA_MI528,mi528,Carrying amount (net)
+EBA_Monetary,EBA_Monetary,EBA_MI529,mi529,Fair value (net)
+EBA_Monetary,EBA_Monetary,EBA_MI53,mi53,Carrying amount
+EBA_Monetary,EBA_Monetary,EBA_MI530,mi530,Nominal amount (net)
+EBA_Monetary,EBA_Monetary,EBA_MI531,mi531,"Carrying amount, fair value, nominal amount (net)"
+EBA_Monetary,EBA_Monetary,EBA_MI532,mi532,"Cash value, market value (net)"
+EBA_Monetary,EBA_Monetary,EBA_MI533,mi533,Market value. Positive
+EBA_Monetary,EBA_Monetary,EBA_MI534,mi534,Additional valuation adjustment
+EBA_Monetary,EBA_Monetary,EBA_MI535,mi535,Upside uncertainty
+EBA_Monetary,EBA_Monetary,EBA_MI536,mi536,QTD revenue
+EBA_Monetary,EBA_Monetary,EBA_MI537,mi537,IPV difference
+EBA_Monetary,EBA_Monetary,EBA_MI538,mi538,Fair value adjustments
+EBA_Monetary,EBA_Monetary,EBA_MI539,mi539,Total of net amount
+EBA_Monetary,EBA_Monetary,EBA_MI549,mi549,Accounting value under trade date accounting
+EBA_Monetary,EBA_Monetary,EBA_MI55,mi55,Limit for grandfathering
+EBA_Monetary,EBA_Monetary,EBA_MI559,mi559,IPV difference.Output testing
+EBA_Monetary,EBA_Monetary,EBA_MI56,mi56,Base amount for calculating the limit
+EBA_Monetary,EBA_Monetary,EBA_MI560,mi560,Amount offset in accounting under trade date accounting
+EBA_Monetary,EBA_Monetary,EBA_MI561,mi561,Amount offset for the calculation of the LR exposure value under trade date accounting
+EBA_Monetary,EBA_Monetary,EBA_MI568,mi568,Nominal value of commitments to pay under settlement date accounting
+EBA_Monetary,EBA_Monetary,EBA_MI57,mi57,Base for calculating the limit for grandfathering of instruments not constituting State aid
+EBA_Monetary,EBA_Monetary,EBA_MI570,mi570,Amount offset for the calculation of the LR exposure value under settlement date accounting
+EBA_Monetary,EBA_Monetary,EBA_MI58,mi58,Amount fully phased-in definition
+EBA_Monetary,EBA_Monetary,EBA_MI582,mi582,Value after accounting netting
+EBA_Monetary,EBA_Monetary,EBA_MI583,mi583,Amount netted under the applicable accounting framework
+EBA_Monetary,EBA_Monetary,EBA_MI586,mi586,"Amount allowed to be netted when the institution transfer the individual original accounts into a single account, setting the original accounts to zero on daily basis."
+EBA_Monetary,EBA_Monetary,EBA_MI587,mi587,"Amount allowed to be netted when the institution transfer the individual original accounts into a single account,  setting the original accounts to zero but does not do it on daily basis."
+EBA_Monetary,EBA_Monetary,EBA_MI591,mi591,Monetary amount (criticality assessment of economic functions)
+EBA_Monetary,EBA_Monetary,EBA_MI6,mi6,Accumulated changes in fair value due to credit risk
+EBA_Monetary,EBA_Monetary,EBA_MI602,mi602,Outstanding amount. Principal
+EBA_Monetary,EBA_Monetary,EBA_MI603,mi603,Outstanding amount. Accrued interest
+EBA_Monetary,EBA_Monetary,EBA_MI623,mi623,Estimated close-out amount
+EBA_Monetary,EBA_Monetary,EBA_MI63,mi63,Average incremental default and migration risk capital charge
+EBA_Monetary,EBA_Monetary,EBA_MI633,mi633,Amount by which the exposure value is reduced
+EBA_Monetary,EBA_Monetary,EBA_MI636,mi636,Non refundable price purchase discount
+EBA_Monetary,EBA_Monetary,EBA_MI637,mi637,Specific credit risk adjustments on underlying exposures
+EBA_Monetary,EBA_Monetary,EBA_MI638,mi638,Reduction due to risk weight cap
+EBA_Monetary,EBA_Monetary,EBA_MI639,mi639,Reduction due to overall cap
+EBA_Monetary,EBA_Monetary,EBA_MI640,mi640,RW corresponding to the protection provider/instrument
+EBA_Monetary,EBA_Monetary,EBA_MI641,mi641,Amounts deducted or added including transitional provisions
+EBA_Monetary,EBA_Monetary,EBA_MI642,mi642,Risk weighted exposure amount under SEC-ERBA
+EBA_Monetary,EBA_Monetary,EBA_MI643,mi643,Risk weighted exposure amount under SEC-SA
+EBA_Monetary,EBA_Monetary,EBA_MI644,mi644,Leverage ratio amount
+EBA_Monetary,EBA_Monetary,EBA_MI645,mi645,Leverage ratio requirement
+EBA_Monetary,EBA_Monetary,EBA_MI646,mi646,Leverage ratio guidance
+EBA_Monetary,EBA_Monetary,EBA_MI65,mi65,Carrying amount [before restatement]
+EBA_Monetary,EBA_Monetary,EBA_MI650,mi650,Replacement cost
+EBA_Monetary,EBA_Monetary,EBA_MI651,mi651,Leverage ratio exposure value net of the exempted CCP leg of client-cleared trade exposures (mean of daily values over a quarter)
+EBA_Monetary,EBA_Monetary,EBA_MI652,mi652,LR exposure value (mean of daily values over a quarter)
+EBA_Monetary,EBA_Monetary,EBA_MI653,mi653,Exposure value deducted from CET 1 or Additional Tier 1 items
+EBA_Monetary,EBA_Monetary,EBA_MI657,mi657,Liquidity coverage weighted amount adjusted
+EBA_Monetary,EBA_Monetary,EBA_MI658,mi658,Risk weighted exposure amount corresponding to the outflow from securitisations toother exposure classes
+EBA_Monetary,EBA_Monetary,EBA_MI66,mi66,Carrying amount of Collateral obtained
+EBA_Monetary,EBA_Monetary,EBA_MI663,mi663,Exposure-weighted average maturity of assets
+EBA_Monetary,EBA_Monetary,EBA_MI667,mi667,Credit risk adjustments during the current period
+EBA_Monetary,EBA_Monetary,EBA_MI678,mi678,Accumulated negative changes for collateral obtained
+EBA_Monetary,EBA_Monetary,EBA_MI679,mi679,Gross carrying amount of collateral obtained
+EBA_Monetary,EBA_Monetary,EBA_MI682,mi682,Amount of cash or cash equivalents collected net of costs
+EBA_Monetary,EBA_Monetary,EBA_MI688,mi688,Write-offs during the period
+EBA_Monetary,EBA_Monetary,EBA_MI689,mi689,Write-offs during the period.Debt forgiveness
+EBA_Monetary,EBA_Monetary,EBA_MI690,mi690,Gross carrying amount of exposures  derecognised in exchange for collateral obtained by taking possession
+EBA_Monetary,EBA_Monetary,EBA_MI691,mi691,"Accumulated impairment, accumulated negative changes in fair value due to credit risk for exposures  derecognised in exchange for collateral obtained by taking possession"
+EBA_Monetary,EBA_Monetary,EBA_MI692,mi692,Cash collected net of costs in exchange of sold collateral
+EBA_Monetary,EBA_Monetary,EBA_MI693,mi693,Fair value of financial instruments replacing collateral sold
+EBA_Monetary,EBA_Monetary,EBA_MI696,mi696,Net cumulated recoveries from litigation procedures concluded during the period
+EBA_Monetary,EBA_Monetary,EBA_MI697,mi697,Gross carrying amount of exposures  derecognised due to litigation procedures concluded during the period
+EBA_Monetary,EBA_Monetary,EBA_MI7,mi7,Accumulated impairment
+EBA_Monetary,EBA_Monetary,EBA_MI702,mi702,Applicable limit for institutions or group
+EBA_Monetary,EBA_Monetary,EBA_MI704,mi704,Size of the derivative business
+EBA_Monetary,EBA_Monetary,EBA_MI705,mi705,Credit derivatives that are recognised as internal hedges against non-trading book credit risk exposures
+EBA_Monetary,EBA_Monetary,EBA_MI723,mi723,Value of open positions
+EBA_Monetary,EBA_Monetary,EBA_MI724,mi724,Nominal amount of transactions (average)
+EBA_Monetary,EBA_Monetary,EBA_MI725,mi725,Nominal amount of transactions (average). Payment transactions (amounts sent)
+EBA_Monetary,EBA_Monetary,EBA_MI726,mi726,Nominal amount of transactions (average). Cash withdrawals
+EBA_Monetary,EBA_Monetary,EBA_MI727,mi727,Nominal amount of transactions (average). Securities settlement (internal and external)
+EBA_Monetary,EBA_Monetary,EBA_MI728,mi728,Fee and commission
+EBA_Monetary,EBA_Monetary,EBA_MI729,mi729,Number of transactions.Underwritten transactions
+EBA_Monetary,EBA_Monetary,EBA_MI740,mi740,Market value. Negative
+EBA_Monetary,EBA_Monetary,EBA_MI744,mi744,Contribution to default fund
+EBA_Monetary,EBA_Monetary,EBA_MI745,mi745,Value of positions
+EBA_Monetary,EBA_Monetary,EBA_MI746,mi746,Nominal amount of transactions
+EBA_Monetary,EBA_Monetary,EBA_MI747,mi747,Peak amount of intraday liquidity or collateral requirements
+EBA_Monetary,EBA_Monetary,EBA_MI748,mi748,Estimated amount of additional liquidity or collateral requirements in a stress situation
+EBA_Monetary,EBA_Monetary,EBA_MI76,mi76,Computable amount
+EBA_Monetary,EBA_Monetary,EBA_MI77,mi77,Computable amount - Individual basis
+EBA_Monetary,EBA_Monetary,EBA_MI770,mi770,"Value of the collateral (pre haircuts, uncapped)"
+EBA_Monetary,EBA_Monetary,EBA_MI772,mi772,Gains and losses on derecognition
+EBA_Monetary,EBA_Monetary,EBA_MI773,mi773,Amount of payment
+EBA_Monetary,EBA_Monetary,EBA_MI776,mi776,Gross deferred amount (undiscounted)
+EBA_Monetary,EBA_Monetary,EBA_MI777,mi777,Adjustment to awarded remuneration
+EBA_Monetary,EBA_Monetary,EBA_MI779,mi779,NSFR weighted amount
+EBA_Monetary,EBA_Monetary,EBA_MI78,mi78,"Computable amount, gross"
+EBA_Monetary,EBA_Monetary,EBA_MI780,mi780,Variation margin
+EBA_Monetary,EBA_Monetary,EBA_MI781,mi781,Net independent collateral amount
+EBA_Monetary,EBA_Monetary,EBA_MI782,mi782,Current exposure
+EBA_Monetary,EBA_Monetary,EBA_MI783,mi783,Effective expected positive exposure
+EBA_Monetary,EBA_Monetary,EBA_MI784,mi784,Alpha used for computing regulatory exposure value
+EBA_Monetary,EBA_Monetary,EBA_MI787,mi787,SA-CCR/Simplified SA-CCR Add-on
+EBA_Monetary,EBA_Monetary,EBA_MI788,mi788,Stressed effective expected positive exposure
+EBA_Monetary,EBA_Monetary,EBA_MI79,mi79,"Computable amount, net"
+EBA_Monetary,EBA_Monetary,EBA_MI793,mi793,Risk weighted exposure amount after supporting factors
+EBA_Monetary,EBA_Monetary,EBA_MI795,mi795,Risk weighted exposure amount pre supporting factors
+EBA_Monetary,EBA_Monetary,EBA_MI796,mi796,Exposure weighted conversion factors
+EBA_Monetary,EBA_Monetary,EBA_MI8,mi8,Accumulated write-offs
+EBA_Monetary,EBA_Monetary,EBA_MI80,mi80,"Computable amount, offsetting position"
+EBA_Monetary,EBA_Monetary,EBA_MI807,mi807,Revaluation difference
+EBA_Monetary,EBA_Monetary,EBA_MI81,mi81,Amount including transitional provisions
+EBA_Monetary,EBA_Monetary,EBA_MI811,mi811,Stable funding weighted amount
+EBA_Monetary,EBA_Monetary,EBA_MI812,mi812,Fair value. Initial margin
+EBA_Monetary,EBA_Monetary,EBA_MI813,mi813,Fair value. Variation margin
+EBA_Monetary,EBA_Monetary,EBA_MI815,mi815,"Carrying amount, nominal amount, net positive current exposure, potential future exposure"
+EBA_Monetary,EBA_Monetary,EBA_MI816,mi816,Gross amount
+EBA_Monetary,EBA_Monetary,EBA_MI817,mi817,Assets held as custodian on behalf of customers
+EBA_Monetary,EBA_Monetary,EBA_MI818,mi818,Total underwritten transactions
+EBA_Monetary,EBA_Monetary,EBA_MI82,mi82,"Computable amount, Total"
+EBA_Monetary,EBA_Monetary,EBA_MI823,mi823,Risk weighted exposure amount before supporting factors
+EBA_Monetary,EBA_Monetary,EBA_MI828,mi828,"Amounts eligible for the purposes of MREL, but not TLAC"
+EBA_Monetary,EBA_Monetary,EBA_MI87,mi87,CRM substitution effects Inflows including value adjustments and provisions
+EBA_Monetary,EBA_Monetary,EBA_MI88,mi88,"CRM substitution effects Inflows, net of value adjustments and provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI884,mi884,"Execution price, Order price"
+EBA_Monetary,EBA_Monetary,EBA_MI885,mi885,Execution price
+EBA_Monetary,EBA_Monetary,EBA_MI886,mi886,Order price
+EBA_Monetary,EBA_Monetary,EBA_MI888,mi888,Contribution to total margin given
+EBA_Monetary,EBA_Monetary,EBA_MI889,mi889,Adjusted value of the collateral (IFR)
+EBA_Monetary,EBA_Monetary,EBA_MI89,mi89,CRM substitution effects Outflows including value adjustments and provisions
+EBA_Monetary,EBA_Monetary,EBA_MI890,mi890,"Market value, option premium"
+EBA_Monetary,EBA_Monetary,EBA_MI9,mi9,Acquisition cost
+EBA_Monetary,EBA_Monetary,EBA_MI90,mi90,CRM Financial collateral: adjusted value (Cvam)
+EBA_Monetary,EBA_Monetary,EBA_MI900,mi900,Requirement expressed as amount
+EBA_Monetary,EBA_Monetary,EBA_MI903,mi903,Percentage of ASA (old)
+EBA_Monetary,EBA_Monetary,EBA_MI904,mi904,Percentage of income (old)
+EBA_Monetary,EBA_Monetary,EBA_MI91,mi91,CRM Funded credit protection (Cva)
+EBA_Monetary,EBA_Monetary,EBA_MI911,mi911,Sensitivity to risk factors
+EBA_Monetary,EBA_Monetary,EBA_MI92,mi92,CRM substitution effects - Funded credit protection
+EBA_Monetary,EBA_Monetary,EBA_MI920,mi920,Amount of overcollateralisation and funded reserve accounts
+EBA_Monetary,EBA_Monetary,EBA_MI925,mi925,Market value (flow)
+EBA_Monetary,EBA_Monetary,EBA_MI93,mi93,CRM substitution effects - Unfunded credit protection: adjusted values (GA)
+EBA_Monetary,EBA_Monetary,EBA_MI931,mi931,Risk weighted exposure amount after supporting factors.Regulatory add-on
+EBA_Monetary,EBA_Monetary,EBA_MI933,mi933,Remunerations threshold
+EBA_Monetary,EBA_Monetary,EBA_MI94,mi94,CRM substitution effects - Value of Credit derivatives
+EBA_Monetary,EBA_Monetary,EBA_MI949,mi949,"Gross carrying amount, Gross carrying amount of Collateral obtained"
+EBA_Monetary,EBA_Monetary,EBA_MI95,mi95,CRM substitution effects - Value of Financial collateral: simple method
+EBA_Monetary,EBA_Monetary,EBA_MI96,mi96,CRM substitution effects - Value of Guarantees
+EBA_Monetary,EBA_Monetary,EBA_MI961,mi961,"Computable amount, risk weighted exposure amount after CAP"
+EBA_Monetary,EBA_Monetary,EBA_MI962,mi962,"8% of computable amount, own funds requirements"
+EBA_Monetary,EBA_Monetary,EBA_MI963,mi963,8% of computable amount
+EBA_Monetary,EBA_Monetary,EBA_MI968,mi968,Average carrying amount over the four quarters
+EBA_Monetary,EBA_Monetary,EBA_MI97,mi97,CRM substitution effects - Value of Other funded credit protection
+EBA_Monetary,EBA_Monetary,EBA_MI98,mi98,"CRM substitution effects Inflows, including value adjustments and provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI981,mi981,Notional amount - V(notional)
+EBA_Monetary,EBA_Monetary,EBA_MI982,mi982,Adjustments for gains and losses already accounted for (P&L) and adjustments for the case of a default (Adjustment)
+EBA_Monetary,EBA_Monetary,EBA_MI988,mi988,Collateral market value
+EBA_Monetary,EBA_Monetary,EBA_MI99,mi99,"CRM substitution effects Outflows, including value adjustments and provisions"
+EBA_Monetary,EBA_Monetary,EBA_MI993,mi993,Expected credit loss amount without overlays (IFRS 9)
+EBA_Monetary,EBA_Monetary,EBA_MI9982,mi9982,"Net jump-to-default (JTD) amount, not risk-weighted"

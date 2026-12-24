@@ -1,0 +1,10 @@
+{
+  "source_repository": "https://github.com/regcommunity/freebird.eil67.configuration.finrep",
+  "source_commit": "f8da02bdf96b049a508ef783a59f6a0346c6dd8e",
+  "source_tag": "v2.0.0",
+  "target_repository": "https://github.com/FreeBIRDHub/freebird.eil67.configuration.finrep",
+  "target_tag": "v2.0.0",
+  "content": "Registered artefacts, module identities, and module versions are unchanged.",
+  "changes": "Active repository locations and workspace commit lock updated for FreeBIRDHub.",
+  "scope": "The selected source release and its Git history; historical refs and releases remain upstream."
+}

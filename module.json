@@ -1,0 +1,138 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "configuration_csv",
+      "output_file": "artefacts/derivation_files/derivation_config.csv",
+      "row_selector": "whole file",
+      "rows_expected": 43,
+      "rows_written": 43,
+      "semantic_type": "configuration_derivation_config",
+      "sha256": "0d627eadb166d4e97c3870043e5943326b009cdd1918c31f6038b9825b8e1207",
+      "source_file": "artefacts/derivation_files/derivation_config.csv"
+    },
+    {
+      "artefact_type": "configuration_csv",
+      "output_file": "artefacts/joins_configuration/in_scope_reports_FINREP_REF.csv",
+      "row_selector": "whole file",
+      "rows_expected": 2,
+      "rows_written": 2,
+      "semantic_type": "configuration_in_scope_reports_finrep_ref",
+      "sha256": "e59f5d724e2e5f625c4c0a6bf26a49a7d342354f131dbf55a28e9fd44fba7665",
+      "source_file": "artefacts/joins_configuration/in_scope_reports_FINREP_REF.csv"
+    },
+    {
+      "artefact_type": "configuration_csv",
+      "output_file": "artefacts/joins_configuration/join_for_product_il_definitions_FINREP_REF.csv",
+      "row_selector": "Whole file from user-authored configuration commit 0cc041677f76a8f7d23e3d4ed1fa21a827e49b81.",
+      "rows_expected": 16,
+      "rows_written": 16,
+      "semantic_type": "configuration_join_for_product_il_definitions_finrep_ref",
+      "sha256": "1574b2e838dc85ffab13dcb52918ee6ace8a3831a4656c4120a1fc9c97d8f572",
+      "source_file": "artefacts/joins_configuration/join_for_product_il_definitions_FINREP_REF.csv"
+    },
+    {
+      "artefact_type": "configuration_csv",
+      "output_file": "artefacts/joins_configuration/join_for_product_to_reference_category_FINREP_REF.csv",
+      "row_selector": "Whole file from user-authored configuration commit 0cc041677f76a8f7d23e3d4ed1fa21a827e49b81.",
+      "rows_expected": 34,
+      "rows_written": 34,
+      "semantic_type": "configuration_join_for_product_to_reference_category_finrep_ref",
+      "sha256": "0748b3bed1016337361697cb8eefb7a117418ef671fbc7f64360d15a1f61bf51",
+      "source_file": "artefacts/joins_configuration/join_for_product_to_reference_category_FINREP_REF.csv"
+    },
+    {
+      "artefact_type": "configuration_csv",
+      "output_file": "resources/derivation_files/derivation_config.csv",
+      "row_selector": "whole file",
+      "rows_expected": 43,
+      "rows_written": 43,
+      "semantic_type": "configuration_derivation_config",
+      "sha256": "0d627eadb166d4e97c3870043e5943326b009cdd1918c31f6038b9825b8e1207",
+      "source_file": "resources/derivation_files/derivation_config.csv"
+    },
+    {
+      "artefact_type": "configuration_csv",
+      "output_file": "resources/dpm_metrics_configuration/configuration_dpm_measure_domain.csv",
+      "row_selector": "whole file",
+      "rows_expected": 436,
+      "rows_written": 436,
+      "semantic_type": "configuration_configuration_dpm_measure_domain",
+      "sha256": "f579f92edc03391174064b72425abfe807a617aebf8f1558062113ecdeff68ad",
+      "source_file": "resources/dpm_metrics_configuration/configuration_dpm_measure_domain.csv"
+    },
+    {
+      "artefact_type": "configuration_csv",
+      "output_file": "resources/extra_variables/extra_variables.csv",
+      "row_selector": "whole file",
+      "rows_expected": 5,
+      "rows_written": 5,
+      "semantic_type": "configuration_extra_variables",
+      "sha256": "051256bde97e5ef6e1a66869028f33b9f7a44205cb2bb64ab158d919f237cdea",
+      "source_file": "resources/extra_variables/extra_variables.csv"
+    }
+  ],
+  "based_on_release": {
+    "branch": "regcommunity-demo-1.2.0",
+    "commit": "9d0cd995e4306fedad7b101fbc9c99ef6889955e",
+    "note": "Updated module content and metadata; see Git history and RELEASE_NOTES.md.",
+    "repository_url": "https://github.com/regcommunity/freebird.eil67.configuration.finrep"
+  },
+  "copied_from": {
+    "branch": "v1.2.0",
+    "commit": "561035d552c059fc7b262f87b4352093a249ec3e",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/freebird.eil67.configuration.finrep"
+  },
+  "dependency_types": {
+    "derived_from": [],
+    "references": []
+  },
+  "dependency_versions": {},
+  "extracted_from": {
+    "branch": "feat/f04_05_inline",
+    "commit": "e00d0d4f9a84f52034e9b0d2a8587c2ce9466995",
+    "path": "modules/freebird.eil67.configuration.finrep",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2"
+  },
+  "module_id": "freebird.configuration.finrep",
+  "module_type": "configuration",
+  "notes": [
+    "Join, derivation and supporting workflow configuration.",
+    "FINREP product-to-reference conditions use INSTRMNT_TYP_PRDCT= for v7.0.0.",
+    "v8.0.0 preserves the user-authored FINREP join configuration from commit 6bb93293cbf2a97d8b073ed3f497cb273088161e.",
+    "v9.0.0 preserves the user-authored FINREP join configuration from commit 0cc041677f76a8f7d23e3d4ed1fa21a827e49b81.",
+    "Coordinated RBirdwatcher release v9.5.0; all selected content-module dependencies use v9.5.0.",
+    "Coordinated RBirdwatcher release v9.6.0; dependency tags and exact commit pins updated together.",
+    "Coordinated RBirdwatcher release v9.7.0; dependency tags and exact commit pins updated together.",
+    "BIRD 6.8 header-alignment testing branch based on v9.7.0; see BIRD_6_8_HEADER_MIGRATION.json for preserved values and compatibility.",
+    "FreeBIRDHub v0.9.1 copies the verified RBirdwatcher BIRD 6.8 content; dependencies select v0.9.1 tags and exact FreeBIRDHub commits.",
+    "v0.9.2: coordinated module versions, tags and exact dependency commits; content preserved.",
+    "v0.9.3: coordinated FINREP module and test-suite release with exact dependency pins; includes the published F04.01 parent cube-link repair.",
+    "FreeBIRDHub release v0.9.6; module version, dependency versions, dependency tags and exact commit pins updated together.",
+    "FreeBIRDHub release v0.9.8; content of BIRD-Software-Solutions freebird.configuration.finrep v0.9.8 (887ecbc3aa58), with release repository URLs and exact dependency commit pins pointing at FreeBIRDHub.",
+    "FreeBIRDHub release v0.9.9: content unchanged; dependencies pinned to their v0.9.9 commits.",
+    "FreeBIRDHub release v0.9.10: content unchanged; dependencies pinned to their v0.9.10 commits.",
+    "FreeBIRDHub release v0.9.11: content unchanged; dependencies pinned to their v0.9.11 commits.",
+    "FreeBIRDHub release v0.9.12: content unchanged; dependencies pinned to their v0.9.12 commits.",
+    "FreeBIRDHub release v0.9.13: content unchanged; dependencies pinned to their v0.9.13 commits.",
+    "FreeBIRDHub release v0.9.14: content unchanged; dependencies pinned to their v0.9.14 commits.",
+    "FreeBIRDHub release v0.9.15: content unchanged; dependencies pinned to their v0.9.15 commits."
+  ],
+  "origin_repository_source": {
+    "branch": "v0.9.3",
+    "commit": "b00433ef5e24a1b0b89c6284915a695847b90c41",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.eil67.configuration.finrep"
+  },
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.configuration.finrep"
+  },
+  "smcubes_standard": "2.0",
+  "source_commit": "7591fcfbd9600f9eed29e569939ecb960a334a70",
+  "source_repo": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2",
+  "status": "release",
+  "version": "v1.3.0"
+}

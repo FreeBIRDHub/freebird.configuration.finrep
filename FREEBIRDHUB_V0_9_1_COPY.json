@@ -1,0 +1,11 @@
+{
+  "version": "v0.9.1",
+  "source_repository": "https://github.com/RBirdwatcher/freebird.eil67.configuration.finrep",
+  "source_branch": "feat/match_ecb_file_headers",
+  "source_commit": "3d276e5e536d834657f00c7791496371740188dd",
+  "source_content_version": "v9.7.0-ecb68.1",
+  "target_repository": "https://github.com/FreeBIRDHub/freebird.eil67.configuration.finrep",
+  "previous_target_commit": "3c816bcccf938561ae5fc88e8b3071c36853661c",
+  "copied_on": "2026-11-18",
+  "content_policy": "CSV, code and fixture bytes retained; release metadata, dependency pins and report-package versions updated."
+}

@@ -1,0 +1,9 @@
+{
+  "baseline_tag": "v9.7.0",
+  "baseline_commit": "3556e64b500da6929e9f7aace7f0f94cf082b3f8",
+  "version": "v9.7.0-ecb68.1",
+  "branch": "feat/match_ecb_file_headers",
+  "files": [],
+  "archived_removed_values": [],
+  "compatibility_notes": []
+}
